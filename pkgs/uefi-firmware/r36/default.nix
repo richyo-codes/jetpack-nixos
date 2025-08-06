@@ -139,7 +139,7 @@ let
       owner = "NVIDIA";
       repo = "edk2-nvidia";
       rev = "r${l4tMajorMinorPatchVersion}";
-      sha256 = "sha256-Hz4IfDotlWRBRad8gfPAUVc2C1+bkTSW04+JpA3aqTY=";
+      sha256 = "sha256-eTX+/B6TtpYyeoeQxJcoN2eS+Mh4DtLthabW7p7jzYQ=";
     };
     patches = edk2NvidiaPatches ++ [
       ###### git log r36.4.3-updates ^r36.4.3 (kept these even in 36.4.4) ######
