@@ -163,11 +163,11 @@ let
         url = "https://github.com/NVIDIA/edk2-nvidia/commit/9d4a790e7786d9699405f15927f2fc391915bb19.patch";
         hash = "sha256-MVzWEzzKPRfDWiqgGnfl9dwgDnPLJxjsvijH5jM2Pgw=";
       })
-      (fetchpatch {
-        # fix: switch default value of PcdSocDisplayHandoffMode to Auto (#125)
-        url = "https://github.com/NVIDIA/edk2-nvidia/commit/a85e6cecf3e37eda685c7c8c9041a570a6397640.patch";
-        hash = "sha256-f4XSCEYE1NOF4sr/OfHxcD/n06o5aod33+6TWyMaoRs=";
-      })
+      # (fetchpatch {
+      #   # fix: switch default value of PcdSocDisplayHandoffMode to Auto (#125)
+      #   url = "https://github.com/NVIDIA/edk2-nvidia/commit/a85e6cecf3e37eda685c7c8c9041a570a6397640.patch";
+      #   hash = "sha256-f4XSCEYE1NOF4sr/OfHxcD/n06o5aod33+6TWyMaoRs=";
+      # })
       #####################################################
 
       # Fix Eqos driver to use correct TX clock name
